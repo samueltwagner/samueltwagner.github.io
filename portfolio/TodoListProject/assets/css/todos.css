@@ -1,87 +1,97 @@
 body {
-	font-family: 'Roboto';
-	background: #003973;  /* fallback for old browsers */
-	background: -webkit-linear-gradient(to right, #E5E5BE, #003973);  /* Chrome 10-25, Safari 5.1-6 */
-	background: linear-gradient(to right, #E5E5BE, #003973); /* W3C, IE 10+/ Edge, Firefox 16+, Chrome 26+, Opera 12+, Safari 7+ */
-}
-
-h1 {
-	background: #2980b9;
-	color: white;
-	margin: 0;
-	padding: 10px 20px;
-	text-transform: uppercase;;
-	font-size: 30px;
-	font-weight: 400;
-}
-
-ul {
-	list-style: none;
-	margin: 0;
-	padding: 0;
-}
-
-li {
-	background: #fff;
-	height: 100px;
-	line-height: 100px;
-	color: #666;
-	font-size: 26px;
-}
-
-li:hover span{
-	width: 100px;
-	opacity: 1.0;
-}
-
-/*every other row color different*/
-li:nth-child(2n){
-	background: #f7f7f7;
-}
-
-span {
-	background: #0CED10;
-	height: 100px;
-	margin-right: 20px;
-	text-align: center;
-	color: white;
-	/*important for magical effect width 0px then hover 40px*/
-	width: 0;
-	display: inline-block;
-	transition: 0.2s linear;
-	opacity: 0;
-}
-
-input {
-	font-size: 30px;
-	background-color: #f7f7f7;
-	width: 100%;
-	box-sizing: border-box;
-	padding: 13px 13px 13px 20px;
-	color: #2980b9;
-	border: 3px solid rgba(0,0,0,0);
-}
-
-/*adds dope focus effects*/
-input:focus{
-	background: #fff;
-	border: 3px solid #2980b9;
-	outline: none;
-}
-
-.fa-pencil {
-	float: right;
+  margin: 0;
+  font-family: 'Roboto', sans-serif;
+  background: #003973;
+  background: linear-gradient(to right, #E5E5BE, #003973);
+  min-height: 100vh;
 }
 
 #container {
-	background: #f7f7f7;
-	width: 720px;
-	height: 500px;
-	margin: 100px auto;
-	box-shadow: 0 0 3px rgba(0,0,0 0.1);
+  background: #f7f7f7;
+  width: 720px;
+  max-width: 95%;
+  margin: 100px auto;
+  box-shadow: 0 0 3px rgba(0, 0, 0, 0.1);
+}
+
+h1 {
+  background: #2980b9;
+  color: white;
+  margin: 0;
+  padding: 10px 20px;
+  text-transform: uppercase;
+  font-size: 30px;
+  font-weight: 400;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.icon-btn {
+  background: none;
+  border: 0;
+  color: white;
+  cursor: pointer;
+  padding: 0;
+  display: inline-flex;
+  align-items: center;
+}
+
+ul {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+li {
+  background: #fff;
+  height: 100px;
+  line-height: 100px;
+  color: #666;
+  font-size: 26px;
+  cursor: pointer;
+}
+
+li:nth-child(2n) {
+  background: #f7f7f7;
+}
+
+li:hover .check {
+  width: 100px;
+  opacity: 1;
+}
+
+.check {
+  background: #0CED10;
+  height: 100px;
+  margin-right: 20px;
+  text-align: center;
+  color: white;
+  width: 0;
+  display: inline-block;
+  transition: 0.2s linear;
+  opacity: 0;
+  vertical-align: middle;
+  font-size: 30px;
+}
+
+input {
+  font-size: 30px;
+  background-color: #f7f7f7;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 13px 13px 13px 20px;
+  color: #2980b9;
+  border: 3px solid rgba(0, 0, 0, 0);
+}
+
+input:focus {
+  background: #fff;
+  border: 3px solid #2980b9;
+  outline: none;
 }
 
 .completed {
-	color: gray;
-	text-decoration: line-through;
+  color: gray;
+  text-decoration: line-through;
 }

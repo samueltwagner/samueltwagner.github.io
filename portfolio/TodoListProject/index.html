@@ -1,27 +1,29 @@
 <!DOCTYPE html>
-<html>
-<head>
-	<title>To-do List</title>
-	<link rel="stylesheet" type="text/css" href="assets/css/todos.css">
-	<link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700" rel="stylesheet">
-	<link rel="stylesheet" type="text/css" href="https://maxcdn.bootstrapcdn.com/font-awesome/4.7.0/css/font-awesome.min.css">
-
-	<script type="text/javascript" src="assets/js/lib/jquery-3.2.1.min.js"></script>
-</head>
-<body>
-
-<div id="container">
-	<h1>To-do List <i class="fa fa-pencil"></i></h1>
-	<input type="text" placeholder="Add To-do">
-
-
-	<ul>
-		<li> <span><i class="fa fa-check"></i></span> Go to Potions Class</li>
-		<li> <span><i class="fa fa-check"></i></span> Buy new Robes</li>
-		<li> <span><i class="fa fa-check"></i></span> Clean Dishes</li>
-	</ul>
-</div>
-
-<script type="text/javascript" src="assets/js/todos.js"></script>
-</body>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>To-do List</title>
+    <link rel="stylesheet" href="assets/css/todos.css">
+    <link href="https://fonts.googleapis.com/css?family=Roboto:400,500,700&display=swap" rel="stylesheet">
+  </head>
+  <body>
+    <div id="container">
+      <h1>
+        To-do List
+        <button id="toggle-input" class="icon-btn" type="button" aria-label="Toggle input">
+          <svg viewBox="0 0 16 16" width="22" height="22" aria-hidden="true">
+            <path fill="currentColor" d="M12.146.146a.5.5 0 0 1 .708 0l3 3a.5.5 0 0 1 0 .708l-10 10a.5.5 0 0 1-.168.11l-5 2a.5.5 0 0 1-.65-.65l2-5a.5.5 0 0 1 .11-.168l10-10zM11.207 2.5 13.5 4.793 14.793 3.5 12.5 1.207 11.207 2.5zm1.586 3L10.5 3.207 4 9.707V10h.5a.5.5 0 0 1 .5.5v.5h.5a.5.5 0 0 1 .5.5v.5h.293l6.5-6.5zm-9.761 5.175-.106.106-1.528 3.821 3.821-1.528.106-.106A.5.5 0 0 1 5 12.5V12h-.5a.5.5 0 0 1-.5-.5V11h-.5a.5.5 0 0 1-.468-.325z"/>
+          </svg>
+        </button>
+      </h1>
+      <input id="todo-input" type="text" placeholder="Add To-do" aria-label="Add To-do">
+      <ul id="todo-list">
+        <li><span class="check" aria-hidden="true">&#10003;</span> Go to Potions Class</li>
+        <li><span class="check" aria-hidden="true">&#10003;</span> Buy new Robes</li>
+        <li><span class="check" aria-hidden="true">&#10003;</span> Clean Dishes</li>
+      </ul>
+    </div>
+    <script src="assets/js/todos.js" defer></script>
+  </body>
 </html>
